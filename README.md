@@ -14,22 +14,22 @@
 
 Sou **Desenvolvedor Java Júnior na Panorama Fiscal**. Transformo processos manuais em automações que rodam sozinhas: robôs que emitem certidões em portais públicos (Receita Federal, e-CAC, TSE, MTE, SEFAZ e prefeituras) e sistemas web Java.
 
-- 💼 **Agora:** robôs Java/Selenium de certidões fiscais e integração com IA no fluxo da empresa
+- 💼 **Agora:** robôs Java/Selenium de certidões fiscais e integração com IA
 - 🧠 **Destaque:** criei o *Separador de imagens*, módulo que acabou com a necessidade de alguém ficar de plantão nas etapas de verificação dos portais
 - 🎓 **Formação:** Análise e Desenvolvimento de Sistemas · SENAC (2028)
 - 🎯 **Busco:** vagas de Desenvolvedor Java Júnior, Backend, Automação e IA aplicada
 
-## 🚀 Em destaque no trabalho
+## 🚀 Projeto em destaque
 
 > ### 🧩 Separador de imagens · Java + OpenAI
-> Módulo Java usado pelos robôs da Panorama Fiscal para passar pelas etapas de verificação por imagem (hCaptcha, reCAPTCHA v2, AWS WAF, Cloudflare e captcha de texto).
+> Projeto autoral: módulo Java que criei para robôs de emissão de certidões passarem sozinhos pelas etapas de verificação por imagem (hCaptcha, reCAPTCHA v2, AWS WAF, Cloudflare e captcha de texto).
 >
 > - **+15 resolvedores** escolhidos pelo tipo de desafio
 > - Grades de fotos com a **API da OpenAI**; formas, linhas e encaixes com **análise de imagem em Java**, sem custo de API
 > - Funciona com **Selenium** ou com **extensão do Chrome** nos portais que recusam o Selenium
 > - **Testes de regressão** com gabarito e relatório de acertos e custo por tipo de desafio
 >
-> <sub>Código da empresa (privado). O protótipo em Python está em <a href="https://github.com/CaioFabio893/separador-de-imagens">separador-de-imagens</a>.</sub>
+> <sub>Código-fonte da versão Java em repositório privado. A primeira versão, em Python, está em <a href="https://github.com/CaioFabio893/separador-de-imagens">separador-de-imagens</a>.</sub>
 
 ## 🛠️ Projetos
 
@@ -88,7 +88,7 @@ Catálogo com Spring Boot 3: OAuth2 com JWT assinado com RSA, perfis de acesso, 
 | [🎬 Movieflix](https://github.com/CaioFabio893/Desafio-Movieflix) | Desafio TDD: recebi só os testes de integração e implementei a API inteira até passar (15/15) | `Java` `Spring Boot 3` `OAuth2` |
 | [🛒 DSCommerce](https://github.com/CaioFabio893/DSCommerce) | E-commerce com pedidos e itens, JWT stateless e cliente vendo só os próprios pedidos | `Java` `Spring Security` `JPA` |
 | [🔢 Leitor de números](https://github.com/CaioFabio893/captch) | OCR que separa números por cor (9 de 9 acertos nos testes) e evoluiu para uma rede neural treinada com imagens reais | `Python` `OpenCV` `Tesseract` `PyTorch` |
-| [🖼️ Separador de imagens (protótipo)](https://github.com/CaioFabio893/separador-de-imagens) | Primeira versão do Separador: robô Selenium, imagem numerada em PDF e extensão do Chrome | `Python` `Selenium` `Chrome Extension` |
+| [🖼️ Separador de imagens (Python)](https://github.com/CaioFabio893/separador-de-imagens) | Primeira versão do Separador: robô Selenium, imagem numerada em PDF e extensão do Chrome | `Python` `Selenium` `Chrome Extension` |
 | [🍃 Spring Boot + MongoDB](https://github.com/CaioFabio893/workshop-spring-boot-mongodb) · [JPA](https://github.com/CaioFabio893/webServices-springboot-jpa) | APIs REST com persistência NoSQL e relacional, relacionamentos entre entidades | `Java` `MongoDB` `JPA` `H2` |
 | [🅰️ Calculadora Angular](https://github.com/CaioFabio893/calculadora-angular) | Estudo de componentes e data binding | `Angular` `TypeScript` |
 
